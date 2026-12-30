@@ -4,7 +4,7 @@ age = int(input("Enter your age: ") )
 
 birth_year = 2026 - age
 
-print (f"your birth year is: {birth_year} " )
+print (f"your birth age is: {birth_year}." )
 
 
 
