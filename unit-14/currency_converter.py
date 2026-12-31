@@ -4,7 +4,7 @@ KWD_TO_NGN = 0.00086
 
 KYD_TO_EU = 0.092
 
-amount = float (input ("Enter amount in naira (NGA):") )
+amount = float(input ("Enter amount in naira (NGA):") )
 
 kwd = amount * KWD_TO_NGN 
 
